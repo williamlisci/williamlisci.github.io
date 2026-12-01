@@ -1,5 +1,11 @@
 [
   {
+    "slug": "su-cang-thang",
+    "title": "Su Cang Thang",
+    "created_at": "2026-12-01",
+    "updated_at": "2026-12-01"
+  },
+  {
     "slug": "nha-lanh-dao",
     "title": "Nha Lanh Dao",
     "created_at": "2026-11-22",
