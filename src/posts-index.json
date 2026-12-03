@@ -36,6 +36,12 @@
     "updated_at": "2026-12-03"
   },
   {
+    "slug": "hoc",
+    "title": "Hoc",
+    "created_at": "2026-08-16",
+    "updated_at": "2026-12-03"
+  },
+  {
     "slug": "mo-hinh-toan-hoc",
     "title": "Mo Hinh Toan Hoc",
     "created_at": "2026-11-29",
@@ -1088,12 +1094,6 @@
   {
     "slug": "hanh-dong",
     "title": "Hanh Dong",
-    "created_at": "2026-08-16",
-    "updated_at": "2026-08-16"
-  },
-  {
-    "slug": "hoc",
-    "title": "Hoc",
     "created_at": "2026-08-16",
     "updated_at": "2026-08-16"
   },
