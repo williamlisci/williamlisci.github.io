@@ -42,6 +42,12 @@
     "updated_at": "2026-12-03"
   },
   {
+    "slug": "quy-luat-an",
+    "title": "Quy Luat An",
+    "created_at": "2026-12-03",
+    "updated_at": "2026-12-03"
+  },
+  {
     "slug": "quy-luat-thong-ke",
     "title": "Quy Luat Thong Ke",
     "created_at": "2026-11-29",
@@ -336,6 +342,12 @@
     "updated_at": "2026-11-15"
   },
   {
+    "slug": "cach-giai-toan",
+    "title": "Cach Giai Toan",
+    "created_at": "2026-11-09",
+    "updated_at": "2026-11-09"
+  },
+  {
     "slug": "dai-nhan",
     "title": "Dai Nhan",
     "created_at": "2026-11-09",
@@ -344,12 +356,6 @@
   {
     "slug": "gia-thuyet-Riemann",
     "title": "Gia Thuyet Riemann",
-    "created_at": "2026-11-09",
-    "updated_at": "2026-11-09"
-  },
-  {
-    "slug": "giai-toan-nhanh",
-    "title": "Giai Toan Nhanh",
     "created_at": "2026-11-09",
     "updated_at": "2026-11-09"
   },
