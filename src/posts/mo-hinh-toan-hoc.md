@@ -1,7 +1,7 @@
 ---
 title: Mo Hinh Toan Hoc
 created_at: '2026-11-29'
-updated_at: '2026-11-29'
+updated_at: '2026-12-03'
 ---
 # Mô hình toán học
 
@@ -53,7 +53,9 @@ Những yếu tố này quyết định mô hình có thể được sử dụng
 
 Xét công thức:
 
-$$N(t)=N_0e^{-\lambda t}$$
+$$
+N(t)=N_0e^{-\lambda t}
+$$
 
 Đây là mô hình toán học kinh điển mô tả sự suy giảm số hạt nhân chưa phân rã trong một mẫu chất phóng xạ.
 
@@ -69,11 +71,15 @@ Mô hình này được xây dựng từ giả thuyết rằng xác suất phân
 
 Từ giả thuyết này, ta có phương trình vi phân:
 
-$$\frac{dN}{dt}=-\lambda N$$
+$$
+\frac{dN}{dt}=-\lambda N
+$$
 
 Giải phương trình với điều kiện ban đầu $N(0)=N_0$, ta thu được:
 
-$$N(t)=N_0e^{-\lambda t}$$
+$$
+N(t)=N_0e^{-\lambda t}
+$$
 
 ### 2.1. Mô hình giúp giải quyết vấn đề gì?
 
@@ -81,7 +87,9 @@ Thay vì phải theo dõi từng hạt nhân riêng lẻ, mô hình cho phép d�
 
 Một đại lượng quan trọng có thể suy ra từ mô hình là chu kỳ bán rã:
 
-$$T_{1/2}=\frac{\ln 2}{\lambda}$$
+$$
+T_{1/2}=\frac{\ln 2}{\lambda}
+$$
 
 Đây là khoảng thời gian cần thiết để số hạt nhân chưa phân rã giảm xuống còn một nửa giá trị ban đầu theo quy luật thống kê.
 
@@ -97,7 +105,9 @@ Tuy nhiên, khi xét một tập hợp rất lớn các hạt nhân, số lượ
 
 Công thức:
 
-$$N(t)=N_0e^{-\lambda t}$$
+$$
+N(t)=N_0e^{-\lambda t}
+$$
 
 thường được sử dụng như một mô hình tất định để mô tả giá trị trung bình hoặc quy mô kỳ vọng của tập hợp hạt nhân.
 
@@ -105,22 +115,30 @@ Trong khi đó, nếu xét số lượng hạt nhân thực tế còn lại, ta 
 
 Giả sử ban đầu có $N_0$ hạt nhân độc lập, xác suất một hạt nhân chưa phân rã sau thời gian $t$ là:
 
-$$p(t)=e^{-\lambda t}$$
+$$
+p(t)=e^{-\lambda t}
+$$
 
 Khi đó, số hạt nhân còn lại có phân phối nhị thức:
 
-$$N(t)\sim \operatorname{Binomial}
-\left(N_0,e^{-\lambda t}\right)$$
+$$
+N(t)\sim \operatorname{Binomial}
+\left(N_0,e^{-\lambda t}\right)
+$$
 
 Giá trị kỳ vọng là:
 
-$$E[N(t)]=N_0e^{-\lambda t}$$
+$$
+E[N(t)]=N_0e^{-\lambda t}
+$$
 
 Phương sai là:
 
-$$\operatorname{Var}[N(t)]
+$$
+\operatorname{Var}[N(t)]
 =N_0e^{-\lambda t}
-\left(1-e^{-\lambda t}\right)$$
+\left(1-e^{-\lambda t}\right)
+$$
 
 Khi số lượng hạt nhân đủ lớn, dao động tương đối quanh giá trị trung bình thường trở nên nhỏ. Vì vậy, mô hình tất định cho kết quả rất hữu ích ở quy mô vĩ mô.
 
@@ -431,7 +449,9 @@ Ví dụ, nếu tăng nhẹ hằng số phân rã $\lambda$, chu kỳ bán rã s
 
 Từ công thức:
 
-$$T_{1/2}=\frac{\ln 2}{\lambda}$$
+$$
+T_{1/2}=\frac{\ln 2}{\lambda}
+$$
 
 Ta thấy chu kỳ bán rã tỷ lệ nghịch với hằng số phân rã.
 

@@ -1,7 +1,7 @@
 ---
 title: Quy Luat Thong Ke
 created_at: '2026-11-29'
-updated_at: '2026-11-29'
+updated_at: '2026-12-03'
 ---
 # Quy luật thống kê
 
@@ -34,7 +34,9 @@ Ví dụ, nếu một đại lượng được tạo thành từ tổng của $N
 
 Do đó, độ dao động tương đối có xu hướng giảm theo:
 
-$$\frac{1}{\sqrt{N}}$$
+$$
+\frac{1}{\sqrt{N}}
+$$
 
 Điều này giải thích tại sao một hệ thống càng có nhiều phần tử độc lập thì các đại lượng tổng hợp thường càng ít biến động tương đối.
 
@@ -53,7 +55,9 @@ Trong vật lý hạt nhân, sự phân rã phóng xạ là một ví dụ đi�
 
 Công thức mô tả:
 
-$$N(t)=N_0e^{-\lambda t}$$
+$$
+N(t)=N_0e^{-\lambda t}
+$$
 
 Trong đó:
 
@@ -64,7 +68,9 @@ Trong đó:
 
 Chu kỳ bán rã được xác định bởi:
 
-$$T_{1/2}=\frac{\ln 2}{\lambda}$$
+$$
+T_{1/2}=\frac{\ln 2}{\lambda}
+$$
 
 Sau mỗi chu kỳ bán rã, số hạt nhân còn lại theo giá trị kỳ vọng giảm đi một nửa.
 
@@ -84,7 +90,9 @@ Không thể theo dõi chính xác vị trí, vận tốc và quỹ đạo của
 
 Đối với khí lý tưởng, phương trình trạng thái là:
 
-$$PV=nRT$$
+$$
+PV=nRT
+$$
 
 Trong đó:
 
@@ -104,7 +112,9 @@ Entropy là một trong những khái niệm quan trọng nhất của nhiệt �
 
 Trong cách tiếp cận thống kê của Boltzmann:
 
-$$S=k_B\ln\Omega$$
+$$
+S=k_B\ln\Omega
+$$
 
 Trong đó:
 
@@ -162,8 +172,10 @@ Tuy nhiên, trong cơ học lượng tử, vấn đề phức tạp hơn.
 
 **Hàm sóng lượng tử** tiến hóa theo phương trình Schrödinger:
 
-$$i\hbar\frac{\partial}{\partial t}|\psi\rangle
-=\hat{H}|\psi\rangle$$
+$$
+i\hbar\frac{\partial}{\partial t}|\psi\rangle
+=\hat{H}|\psi\rangle
+$$
 
 Phương trình này mô tả sự tiến hóa tất định của trạng thái lượng tử theo thời gian.
 
@@ -171,11 +183,15 @@ Nhưng khi thực hiện phép đo, kết quả thu được thường không th
 
 Nếu trạng thái lượng tử được biểu diễn dưới dạng:
 
-$$|\psi\rangle=\sum_i c_i|i\rangle$$
+$$
+|\psi\rangle=\sum_i c_i|i\rangle
+$$
 
 Thì xác suất thu được kết quả tương ứng với trạng thái $|i\rangle$ là:
 
-$$P(i)=|c_i|^2$$
+$$
+P(i)=|c_i|^2
+$$
 
 Ví dụ, trong thí nghiệm hai khe, từng hạt lượng tử được ghi nhận tại những vị trí riêng biệt trên màn hình. Vị trí xuất hiện của một hạt đơn lẻ không thể được dự đoán chính xác theo quy tắc Born, nhưng khi tích lũy rất nhiều lần đo, các điểm xuất hiện tạo thành một hình ảnh giao thoa có phân bố xác suất đặc trưng.
 

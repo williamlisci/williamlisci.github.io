@@ -1,7 +1,7 @@
 ---
 title: Gia Thuyet Kakeya
 created_at: '2026-11-05'
-updated_at: '2026-11-05'
+updated_at: '2026-12-03'
 ---
 # Giả thuyết Kakeya
 
@@ -45,7 +45,10 @@ Một tập $E \subset \mathbb{R}^n$ được gọi là **tập Kakeya** nếu v
 
 ### 2.2. Giả thuyết Kakeya dạng tập (Kakeya Set Conjecture)
 Mọi tập Kakeya $E \subset \mathbb{R}^n$ đều phải có:
-$$\dim_H(E) = n \quad \text{và} \quad \dim_M(E) = n$$
+
+$$
+\dim_H(E) = n \quad \text{và} \quad \dim_M(E) = n
+$$
 
 Trong đó:
 * $\dim_H$ là **số chiều Hausdorff**.
@@ -57,10 +60,16 @@ Trong đó:
 
 ### 2.3. Giả thuyết hàm cực đại Kakeya (Kakeya Maximal Function Conjecture)
 Đặt $\mathbb{T}_{\delta}$ là tập hợp các ống (tube) đường kính $\delta$ và chiều dài 1 trong $\mathbb{R}^n$. Với $f \in L^1_{\text{loc}}(\mathbb{R}^n)$, hàm cực đại Kakeya $f_{\delta}^*(e)$ theo hướng $e \in S^{n-1}$ được định nghĩa:
-$$f_{\delta}^*(e) = \sup_{T \| e} \frac{1}{|T|} \int_T |f(x)| \, dx$$
+
+$$
+f_{\delta}^*(e) = \sup_{T \| e} \frac{1}{|T|} \int_T |f(x)| \, dx
+$$
 
 Giả thuyết phát biểu rằng với mọi $\varepsilon > 0$:
-$$\|f_{\delta}^*\|_{L^n(S^{n-1})} \leq C_\varepsilon \delta^{-\varepsilon} \|f\|_{L^n(\mathbb{R}^n)}$$
+
+$$
+\|f_{\delta}^*\|_{L^n(S^{n-1})} \leq C_\varepsilon \delta^{-\varepsilon} \|f\|_{L^n(\mathbb{R}^n)}
+$$
 
 *Giả thuyết hàm cực đại kéo theo Giả thuyết dạng tập, nhưng chiều ngược lại không nhất thiết đúng.*
 

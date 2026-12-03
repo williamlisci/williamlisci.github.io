@@ -1,7 +1,7 @@
 ---
 title: Hat WIMP
 created_at: '2026-09-20'
-updated_at: '2026-09-20'
+updated_at: '2026-12-03'
 ---
 ## 1. Một vũ trụ thiếu hụt khối lượng
 
@@ -31,7 +31,9 @@ Sức hấp dẫn của WIMP đến từ một sự trùng hợp đẹp:
 2. Khi vũ trụ giãn nở và nguội đi, mật độ WIMP thấp đến mức chúng không còn gặp nhau để hủy cặp. Chúng bị "đóng băng" (*freeze-out*) và phần còn sót lại tồn tại đến ngày nay.
 3. Lượng sót lại tỉ lệ nghịch với xác suất hủy cặp:
 
-$$\Omega_\chi h^2 \approx \frac{3\times10^{-27}\ \text{cm}^3\text{s}^{-1}}{\langle\sigma v\rangle}$$
+$$
+\Omega_\chi h^2 \approx \frac{3\times10^{-27}\ \text{cm}^3\text{s}^{-1}}{\langle\sigma v\rangle}
+$$
 
 Nếu WIMP hủy cặp với cường độ cỡ lực yếu, $\langle\sigma v\rangle \approx 3\times10^{-26}\ \text{cm}^3\text{s}^{-1}$, thì ra $\Omega_\chi h^2 \approx 0.1$, đúng bằng giá trị đo được từ CMB. Một hạt được đề xuất vì những lý do hoàn toàn khác (vật lý hạt ở thang lực yếu) lại tự động cho đúng lượng vật chất tối. Đó là lý do người ta gọi là "phép màu".
 

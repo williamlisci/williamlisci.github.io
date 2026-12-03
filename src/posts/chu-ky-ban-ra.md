@@ -1,7 +1,7 @@
 ---
 title: Chu Ky Ban Ra
 created_at: '2026-11-29'
-updated_at: '2026-11-29'
+updated_at: '2026-12-03'
 ---
 # Chu kỳ bán rã
 
@@ -54,11 +54,15 @@ Ví dụ, nếu sau chu kỳ thứ nhất có 500.000 hạt nhân phân rã thì
 
 Số hạt nhân phóng xạ còn lại tại thời điểm $t$:
 
-$$N(t)=N_0\cdot 2^{-t/T_{1/2}}$$
+$$
+N(t)=N_0\cdot 2^{-t/T_{1/2}}
+$$
 
 Công thức tương đương:
 
-$$N(t)=N_0e^{-\lambda t}$$
+$$
+N(t)=N_0e^{-\lambda t}
+$$
 
 Trong đó:
 
@@ -70,11 +74,15 @@ Trong đó:
 
 Mối liên hệ giữa hằng số phân rã và chu kỳ bán rã:
 
-$$\lambda=\frac{\ln 2}{T_{1/2}}$$
+$$
+\lambda=\frac{\ln 2}{T_{1/2}}
+$$
 
 Với:
 
-$$\ln 2\approx0,693147$$
+$$
+\ln 2\approx0,693147
+$$
 
 Như vậy, nếu biết chu kỳ bán rã của một đồng vị, chúng ta có thể tính được số hạt nhân còn lại tại bất kỳ thời điểm nào.
 
@@ -88,15 +96,21 @@ Ngoài chu kỳ bán rã, vật lý hạt nhân còn sử dụng một đại l�
 
 Công thức:
 
-$$\tau=\frac{1}{\lambda}$$
+$$
+\tau=\frac{1}{\lambda}
+$$
 
 Kết hợp với công thức chu kỳ bán rã:
 
-$$\tau=\frac{T_{1/2}}{\ln 2}$$
+$$
+\tau=\frac{T_{1/2}}{\ln 2}
+$$
 
 Hay:
 
-$$\tau\approx1,443T_{1/2}$$
+$$
+\tau\approx1,443T_{1/2}
+$$
 
 Điều này cho thấy thời gian sống trung bình lớn hơn chu kỳ bán rã khoảng 1,44 lần.
 
@@ -132,11 +146,13 @@ Cần phân biệt chu kỳ bán rã vật lý với thời gian chất phóng x
 
 Do đó, khi đánh giá sự suy giảm hoạt độ phóng xạ trong cơ thể, y học sử dụng thêm khái niệm **chu kỳ bán rã hiệu dụng**:
 
-$$\frac{1}{T_{\text{hiệu dụng}}}
+$$
+\frac{1}{T_{\text{hiệu dụng}}}
 =
 \frac{1}{T_{\text{vật lý}}}
 +
-\frac{1}{T_{\text{sinh học}}}$$
+\frac{1}{T_{\text{sinh học}}}
+$$
 
 Đại lượng này kết hợp cả sự phân rã hạt nhân và quá trình đào thải sinh học.
 
@@ -154,7 +170,9 @@ Hai đại lượng này cho phép suy ngược ra chu kỳ bán rã.
 
 Theo định luật Avogadro, một mol chất chứa khoảng:
 
-$$N_A=6,02214076\times10^{23}$$
+$$
+N_A=6,02214076\times10^{23}
+$$
 
 hạt.
 
@@ -162,7 +180,9 @@ Khối lượng mol của Pu-239 xấp xỉ 239 g/mol.
 
 Do đó, số hạt nhân trong 1 gam Pu-239 tinh khiết được tính bằng:
 
-$$N=\frac{m}{M}\cdot N_A$$
+$$
+N=\frac{m}{M}\cdot N_A
+$$
 
 Với:
 
@@ -172,9 +192,13 @@ Với:
 
 Thay số:
 
-$$N=\frac{1}{239}\times6,022\times10^{23}$$
+$$
+N=\frac{1}{239}\times6,022\times10^{23}
+$$
 
-$$N\approx2,52\times10^{21}$$
+$$
+N\approx2,52\times10^{21}
+$$
 
 Như vậy, chỉ 1 gam Pu-239 đã chứa khoảng 2,52 tỷ tỷ hạt nhân.
 
@@ -190,7 +214,9 @@ Mặc dù xác suất phân rã của từng hạt nhân trong một giây cực
 
 Công thức:
 
-$$A=\lambda N$$
+$$
+A=\lambda N
+$$
 
 Trong đó:
 
@@ -200,7 +226,9 @@ Trong đó:
 
 Một gam Pu-239 tinh khiết có độ phóng xạ xấp xỉ:
 
-$$A\approx2,3\times10^9\text{ Bq}$$
+$$
+A\approx2,3\times10^9\text{ Bq}
+$$
 
 Điều này có nghĩa mẫu vật xảy ra trung bình khoảng 2,3 tỷ sự kiện phân rã mỗi giây.
 
@@ -218,40 +246,58 @@ Vì vậy, không phải cứ đo được một số xung trong máy là có th
 
 Từ phương trình:
 
-$$A=\lambda N$$
+$$
+A=\lambda N
+$$
 
 Ta có:
 
-$$\lambda=\frac{A}{N}$$
+$$
+\lambda=\frac{A}{N}
+$$
 
 Mặt khác:
 
-$$T_{1/2}=\frac{\ln2}{\lambda}$$
+$$
+T_{1/2}=\frac{\ln2}{\lambda}
+$$
 
 Kết hợp hai công thức:
 
-$$T_{1/2}=\frac{N\ln2}{A}$$
+$$
+T_{1/2}=\frac{N\ln2}{A}
+$$
 
 Đây là nguyên lý toán học quan trọng: **Biết số hạt nhân chưa phân rã và tốc độ phân rã của chúng, chúng ta có thể suy ra chu kỳ bán rã mà không cần chờ quá trình phân rã hoàn thành.**
 
 Ví dụ với 1 gam Pu-239:
 
-$$N\approx2,52\times10^{21}$$
+$$
+N\approx2,52\times10^{21}
+$$
 
-$$A\approx2,3\times10^9\text{ Bq}$$
+$$
+A\approx2,3\times10^9\text{ Bq}
+$$
 
 Suy ra:
 
-$$T_{1/2}
+$$
+T_{1/2}
 =
 \frac{2,52\times10^{21}\times0,693}
-{2,3\times10^9}$$
+{2,3\times10^9}
+$$
 
-$$T_{1/2}\approx7,59\times10^{11}\text{ giây}$$
+$$
+T_{1/2}\approx7,59\times10^{11}\text{ giây}
+$$
 
 Đổi sang năm:
 
-$$T_{1/2}\approx24.100\text{ năm}$$
+$$
+T_{1/2}\approx24.100\text{ năm}
+$$
 
 Kết quả phù hợp với giá trị thực nghiệm của Pu-239.
 
@@ -261,11 +307,15 @@ Kết quả phù hợp với giá trị thực nghiệm của Pu-239.
 
 Đơn vị SI của độ phóng xạ là **Becquerel (Bq)**:
 
-$$1\text{ Bq}=1\text{ phân rã/giây}$$
+$$
+1\text{ Bq}=1\text{ phân rã/giây}
+$$
 
 Ngoài ra còn có đơn vị cũ là Curie (Ci):
 
-$$1\text{ Ci}=3,7\times10^{10}\text{ Bq}$$
+$$
+1\text{ Ci}=3,7\times10^{10}\text{ Bq}
+$$
 
 Curie ban đầu được xây dựng dựa trên độ phóng xạ của khoảng 1 gam Radium-226.
 
@@ -285,7 +335,9 @@ Trong thời gian dài, Bi-209 được xem là đồng vị bền nhất trong 
 
 Kết quả thực nghiệm ban đầu xác định chu kỳ bán rã:
 
-$$T_{1/2}=(1,9\pm0,2)\times10^{19}\text{ năm}$$
+$$
+T_{1/2}=(1,9\pm0,2)\times10^{19}\text{ năm}
+$$
 
 Giá trị này lớn hơn tuổi vũ trụ hiện nay, khoảng 13,8 tỷ năm, hơn một tỷ lần.
 

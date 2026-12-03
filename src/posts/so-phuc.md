@@ -1,7 +1,7 @@
 ---
 title: So Phuc
 created_at: '2026-11-09'
-updated_at: '2026-11-09'
+updated_at: '2026-12-03'
 ---
 **Số phức** đóng vai trò cốt lõi và là công cụ không thể thiếu trong nhiều ngành khoa học kỹ thuật. Nhờ sự kết hợp giữa phần thực và phần ảo — trong đó phép nhân với đơn vị ảo $j$ tương ứng với phép quay 90° — số phức giúp biểu diễn đồng thời biên độ và pha, từ đó đơn giản hóa nhiều bài toán vốn rất phức tạp nếu chỉ dùng số thực.
 
@@ -15,7 +15,11 @@ Dưới đây là các **ứng dụng** quan trọng nhất của số phức tr
 
 - **Biểu diễn dòng điện xoay chiều:** Trong mạch điện AC, điện áp và dòng điện là các đại lượng hình sin biến đổi theo thời gian. Với mạch tuyến tính ở chế độ xoay chiều hình sin dừng, kỹ sư sử dụng **số phức dạng phasor** để biểu diễn các đại lượng này theo biên độ và pha, thay vì phải giải trực tiếp các phương trình vi phân phức tạp.
 - **Tổng trở (impedance – $Z$):** Tổng trở trong mạch điện xoay chiều được biểu diễn bằng số phức:
-  $$Z = R + jX$$
+
+  $$
+  Z = R + jX
+  $$
+
   trong đó $R$ là **điện trở thuần**, $X$ là **điện kháng** (gồm cảm kháng và dung kháng; tùy quy ước có thể viết $X = X_L - X_C$).
 - **Tính toán mạch điện:** Định luật Ohm và các định luật Kirchhoff vẫn giữ nguyên dạng khi chuyển sang mạch xoay chiều bằng cách dùng số phức, giúp việc phân tích mạch gồm điện trở, tụ điện và cuộn cảm trở nên thuận lợi tương tự như tính toán với điện trở thuần.
 

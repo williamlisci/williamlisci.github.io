@@ -1,7 +1,7 @@
 ---
 title: Phan Vat Chat
 created_at: '2026-09-19'
-updated_at: '2026-09-19'
+updated_at: '2026-12-03'
 ---
 Mỗi hạt vật chất đều có một "bản sao" mang điện tích ngược lại, gọi là **phản hạt**. Phản hạt của electron là positron, của proton là phản proton. Khi một hạt gặp phản hạt của nó, cả hai **triệt tiêu** và biến thành năng lượng theo công thức nổi tiếng $E = mc^2$, chủ yếu dưới dạng tia gamma.
 
@@ -13,7 +13,9 @@ Nhưng vũ trụ quan sát được hầu như chỉ chứa vật chất. Ta kh�
 
 Vũ trụ sơ khai không đối xứng hoàn hảo. Cứ khoảng vài tỷ đến mười tỷ cặp hạt – phản hạt thì dư ra **một hạt vật chất**. Các nhà vật lý đo độ lệch này bằng tỷ lệ baryon trên photon:
 
-$$\eta \approx 6 \times 10^{-10}$$
+$$
+\eta \approx 6 \times 10^{-10}
+$$
 
 Nói đơn giản: cứ khoảng 10 tỷ photon thì có khoảng 6 hạt baryon (proton, neutron) còn sót lại. 
 

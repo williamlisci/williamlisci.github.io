@@ -1,7 +1,7 @@
 ---
 title: Tich Phan
 created_at: '2026-09-06'
-updated_at: '2026-09-06'
+updated_at: '2026-12-03'
 ---
 # Lịch sử nghiên cứu và Ứng dụng của Tích phân
 
@@ -90,7 +90,9 @@ Nếu Ta cắt thành cả **triệu** dải mỏng như sợi tóc — kết qu
 
 **Tích phân** chính là: cắt thành vô số dải càng lúc càng mỏng, rồi tính tổng diện tích các dải.
 
-$$\text{Diện tích} = \int_a^b f(x)\, dx$$
+$$
+\text{Diện tích} = \int_a^b f(x)\, dx
+$$
 
 ## 4. Vậy $dx$ là gì?
 

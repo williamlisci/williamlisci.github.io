@@ -1,7 +1,7 @@
 ---
 title: Chu Trinh Nhien Lieu Hat Nhan Khep Kin
 created_at: '2026-11-29'
-updated_at: '2026-11-29'
+updated_at: '2026-12-03'
 ---
 # Chu trình nhiên liệu hạt nhân khép kín
 
@@ -45,11 +45,15 @@ Theo các phân tích của ngành năng lượng hạt nhân, chu trình sử d
 
 Về nguyên lý, uranium-238 có thể hấp thụ neutron và trải qua chuỗi biến đổi hạt nhân để tạo thành plutonium-239:
 
-$$^{238}U+n\rightarrow ^{239}U$$
+$$
+^{238}U+n\rightarrow ^{239}U
+$$
 
 Sau đó:
 
-$$^{239}U\rightarrow ^{239}Np\rightarrow ^{239}Pu$$
+$$
+^{239}U\rightarrow ^{239}Np\rightarrow ^{239}Pu
+$$
 
 Plutonium-239 là đồng vị có khả năng phân hạch và có thể được sử dụng làm nhiên liệu trong các lò phản ứng thích hợp.
 
