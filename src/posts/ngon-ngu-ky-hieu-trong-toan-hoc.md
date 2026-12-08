@@ -3,7 +3,7 @@ title: Ngon Ngu Ky Hieu Trong Toan Hoc
 created_at: '2026-12-06'
 updated_at: '2026-12-06'
 ---
-# Ngôn ngữ ký hiệu trong toán học: Công cụ nhận thức và bộ khuếch đại trí tuệ
+# Ngôn ngữ ký hiệu trong toán học
 
 ## Mở đầu
 

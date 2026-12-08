@@ -1,5 +1,5 @@
 ---
-title: Học tăng cường từ phản hồi của con người
+title: Hoc tang cuong tu phan hoi con nguoi 
 created_at: '2026-11-23'
 updated_at: '2026-12-03'
 ---

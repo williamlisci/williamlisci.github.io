@@ -1,5 +1,11 @@
 [
   {
+    "slug": "chuan-bi-cho-tuong-lai",
+    "title": "Chuan Bi Cho Tuong Lai",
+    "created_at": "2026-12-08",
+    "updated_at": "2026-12-08"
+  },
+  {
     "slug": "ngon-ngu-ky-hieu-trong-toan-hoc",
     "title": "Ngon Ngu Ky Hieu Trong Toan Hoc",
     "created_at": "2026-12-06",
@@ -37,7 +43,7 @@
   },
   {
     "slug": "Hoc-tang-cuong-tu-phan-hoi-cua-con-nguoi",
-    "title": "Học tăng cường từ phản hồi của con người",
+    "title": "Hoc tang cuong tu phan hoi con nguoi",
     "created_at": "2026-11-23",
     "updated_at": "2026-12-03"
   },
