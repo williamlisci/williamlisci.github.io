@@ -12,6 +12,12 @@
     "updated_at": "2026-12-11"
   },
   {
+    "slug": "nang-luc-du-doan-buoc-tiep-theo",
+    "title": "Năng lực dự đoán bước tiếp theo trong giải toán",
+    "created_at": "2026-09-27",
+    "updated_at": "2026-12-11"
+  },
+  {
     "slug": "gia-thuyet-Riemann",
     "title": "Giả thuyết Riemann",
     "created_at": "2026-11-09",
@@ -758,12 +764,6 @@
   {
     "slug": "chanh-niem",
     "title": "Chanh Niem",
-    "created_at": "2026-09-27",
-    "updated_at": "2026-09-27"
-  },
-  {
-    "slug": "nang-luc-du-doan",
-    "title": "Nang Luc Du Doan",
     "created_at": "2026-09-27",
     "updated_at": "2026-09-27"
   },
