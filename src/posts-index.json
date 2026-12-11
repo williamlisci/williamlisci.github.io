@@ -1,5 +1,17 @@
 [
   {
+    "slug": "AI-va-nghien-cuu-khoa-hoc",
+    "title": "AI Va Nghien Cuu Khoa Hoc",
+    "created_at": "2026-12-11",
+    "updated_at": "2026-12-11"
+  },
+  {
+    "slug": "AI",
+    "title": "AI",
+    "created_at": "2026-08-16",
+    "updated_at": "2026-12-11"
+  },
+  {
     "slug": "gia-thuyet-Riemann",
     "title": "Giả thuyết Riemann",
     "created_at": "2026-11-09",
@@ -1046,12 +1058,6 @@
   {
     "slug": "AI-vacxin",
     "title": "AI Vacxin",
-    "created_at": "2026-08-16",
-    "updated_at": "2026-08-16"
-  },
-  {
-    "slug": "AI",
-    "title": "AI",
     "created_at": "2026-08-16",
     "updated_at": "2026-08-16"
   },
