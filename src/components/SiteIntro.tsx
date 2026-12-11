@@ -30,7 +30,7 @@ const SiteIntro: React.FC<SiteIntroProps> = ({ totalPosts, latestUpdatedAt }) =>
 
         <br />- Tổng số bài đăng: {totalPosts} bài.
         {latestUpdatedAt && ` Cập nhật lần cuối: ${latestUpdatedAt}.`}
-        <br />- Cố vấn khoa học: Gemini AI
+        <br />- Cố vấn khoa học: Claude AI
       </p>
     </div>
   );

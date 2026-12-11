@@ -36,6 +36,12 @@
     "updated_at": "2026-12-11"
   },
   {
+    "slug": "su-chuan-bi",
+    "title": "Su Chuan Bi",
+    "created_at": "2026-10-26",
+    "updated_at": "2026-12-11"
+  },
+  {
     "slug": "thau-hieu-con-nguoi",
     "title": "Thau Hieu Con Nguoi",
     "created_at": "2026-12-11",
@@ -638,12 +644,6 @@
   {
     "slug": "su-can-than",
     "title": "Su Can Than",
-    "created_at": "2026-10-26",
-    "updated_at": "2026-10-26"
-  },
-  {
-    "slug": "su-chuan-bi",
-    "title": "Su Chuan Bi",
     "created_at": "2026-10-26",
     "updated_at": "2026-10-26"
   },
