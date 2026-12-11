@@ -5,6 +5,7 @@ import postsIndex from "../posts-index.json";
 import { useDocumentMeta } from "../hooks/useDocumentMeta";
 import SiteIntro from "./SiteIntro";
 import FeaturedPosts from "./FeaturedPosts";
+import ContributionGraph from "./ContributionGraph";
 import {
   FEATURED_POST_SLUGS,
   MAX_FEATURED_POSTS,
@@ -26,6 +27,7 @@ const featuredPosts = FEATURED_POST_SLUGS.slice(0, MAX_FEATURED_POSTS)
 const PostList: React.FC = () => {
   const [searchQuery, setSearchQuery] = useState("");
   const [currentPage, setCurrentPage] = useState(1);
+  const [selectedDate, setSelectedDate] = useState<string | null>(null);
 
   useDocumentMeta({
     title: "Blog — William Li",
@@ -37,9 +39,11 @@ const PostList: React.FC = () => {
   // (vd: khi bấm chuyển trang thì không cần filter lại toàn bộ list)
   const filteredPosts = useMemo(() => {
     const query = searchQuery.trim().toLowerCase();
-    if (!query) return posts;
-    return posts.filter((post) => post.title.toLowerCase().includes(query));
-  }, [searchQuery]);
+    return posts.filter((post) => {
+      const matchesQuery = !query || post.title.toLowerCase().includes(query);
+      return matchesQuery && (!selectedDate || post.created_at === selectedDate);
+    });
+  }, [searchQuery, selectedDate]);
 
   const totalPages = Math.max(1, Math.ceil(filteredPosts.length / POSTS_PER_PAGE));
   const safePage = Math.min(currentPage, totalPages);
@@ -66,7 +70,18 @@ const PostList: React.FC = () => {
           latestUpdatedAt={posts[0]?.updated_at ?? posts[0]?.created_at ?? null}
         />
 
-        <div className="mb-8">
+        <FeaturedPosts posts={featuredPosts} />
+
+        <ContributionGraph
+          posts={posts}
+          selectedDate={selectedDate}
+          onSelectDate={(date) => {
+            setSelectedDate(date);
+            setCurrentPage(1);
+          }}
+        />
+
+        <div className="mb-2">
           <label htmlFor="post-search" className="sr-only">
             Tìm kiếm bài viết theo tiêu đề
           </label>
@@ -95,11 +110,9 @@ const PostList: React.FC = () => {
           </div>
         </div>
 
-        <FeaturedPosts posts={featuredPosts} />
-
         {paginatedPosts.length === 0 ? (
           <p className="text-gray-400 text-center py-12">
-            Không tìm thấy bài viết nào khớp với &quot;{searchQuery}&quot;.
+            Không tìm thấy bài viết nào phù hợp với bộ lọc hiện tại.
           </p>
         ) : (
           <ul className="space-y-4">
