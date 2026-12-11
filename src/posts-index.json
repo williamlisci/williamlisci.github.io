@@ -12,8 +12,14 @@
     "updated_at": "2026-12-11"
   },
   {
+    "slug": "mat-ma-hau-luong-tu",
+    "title": "Mat Ma Hau Luong Tu",
+    "created_at": "2026-12-11",
+    "updated_at": "2026-12-11"
+  },
+  {
     "slug": "nang-luc-du-doan-buoc-tiep-theo",
-    "title": "Năng lực dự đoán bước tiếp theo trong giải toán",
+    "title": "Năng lực dự đoán bước tiếp theo",
     "created_at": "2026-09-27",
     "updated_at": "2026-12-11"
   },
