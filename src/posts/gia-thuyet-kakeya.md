@@ -1,9 +1,8 @@
 ---
 title: Gia Thuyet Kakeya
 created_at: '2026-11-05'
-updated_at: '2026-12-03'
+updated_at: '2026-12-13'
 ---
-# Giả thuyết Kakeya
 
 > **Thời điểm cập nhật:** Tháng 11/2026  
 > **Lưu ý:** Các kết quả chưa trải qua kiểm chứng độc lập từ cộng đồng chuyên môn được đánh dấu cảnh báo ⚠️.

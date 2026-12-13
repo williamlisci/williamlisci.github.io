@@ -1,10 +1,8 @@
 ---
-title: "Giả thuyết Riemann"
+title: "Gia thuyet Riemann"
 created_at: '2026-11-09'
-updated_at: '2026-12-10'
+updated_at: '2026-12-13'
 ---
-
-# Giả thuyết Riemann
 
 **Giả thuyết Riemann** (*Riemann Hypothesis – RH*) do Bernhard Riemann đề xuất năm 1859 là bài toán trọng tâm của lý thuyết số giải tích, đồng thời là một trong Bảy bài toán thiên niên kỷ của Viện Toán học Clay (2000) và là bài toán duy nhất kế thừa từ danh sách Bài toán thứ 8 của David Hilbert năm 1900. Phát biểu về vị trí các không điểm của **hàm zeta Riemann** thực chất chi phối hiểu biết của chúng ta về quy luật phân bố của các số nguyên tố.
 

@@ -1,13 +1,7 @@
 ---
-title: "Năng lực dự đoán bước tiếp theo"
+title: "Nang luc du doan buoc tiep theo trong toan hoc"
 created_at: '2026-09-27'
-updated_at: '2026-12-11'
----
-
-**Tóm tắt:** Trong các bài toán phi chuẩn (non-routine problems) chưa có thuật toán giải trực tiếp, năng lực dự đoán bước tiếp theo đóng vai trò thu hẹp không gian tìm kiếm và định hướng phép biến đổi. Hoạt động nhận thức này không phải linh cảm ngẫu nhiên mà là sự kết hợp giữa tri thức nền, chiến lược heuristic và điều khiển siêu nhận thức. Bài viết phân tích cơ chế hình thành dự đoán, phân loại độ tin cậy của trực giác toán học dựa trên bằng chứng thực nghiệm, đồng thời đề xuất khung kiểm chứng logic và quy trình rèn luyện có chủ đích.
-
-**Từ khóa:** dự đoán bước tiếp theo, giải toán phi chuẩn, heuristic, trực giác toán học, siêu nhận thức, kiểm chứng logic.
-
+updated_at: '2026-12-13'
 ---
 
 ## 1. Bản chất của dự đoán trong giải toán
