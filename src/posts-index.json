@@ -1,5 +1,17 @@
 [
   {
+    "slug": "tu-duy-do-duong-trong-toan-hoc",
+    "title": "Tu Duy Do Duong Trong Toan Hoc",
+    "created_at": "2026-12-15",
+    "updated_at": "2026-12-15"
+  },
+  {
+    "slug": "tu-duy-tung-buoc",
+    "title": "Tu Duy Tung Buoc",
+    "created_at": "2026-11-24",
+    "updated_at": "2026-12-15"
+  },
+  {
     "slug": "gia-thuyet-kakeya",
     "title": "Gia Thuyet Kakeya",
     "created_at": "2026-11-05",
@@ -315,12 +327,6 @@
     "slug": "tu-duy-phan-bien",
     "title": "Tu Duy Phan Bien",
     "created_at": "2026-08-16",
-    "updated_at": "2026-11-24"
-  },
-  {
-    "slug": "tu-duy-tung-buoc",
-    "title": "Tu Duy Tung Buoc",
-    "created_at": "2026-11-24",
     "updated_at": "2026-11-24"
   },
   {
