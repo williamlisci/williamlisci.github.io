@@ -1,7 +1,7 @@
 /**
  * Script: add-frontmatter.mjs
  * Mục đích: Quét toàn bộ src/posts/*.md, với file NÀO CHƯA CÓ frontmatter
- * thì tự động chèn thêm title (suy từ tên file) + created_at + updated_at (ngày hiện tại dạng YYYY-MM-DD).
+ * thì tự động chèn thêm title (suy từ tiêu đề H1 đầu tiên, hoặc tên file) + created_at + updated_at (ngày hiện tại dạng YYYY-MM-DD).
  *
  * File nào đã có frontmatter (bắt đầu bằng "---") sẽ được bỏ qua, không đụng vào.
  *
@@ -27,6 +27,11 @@ function slugToTitle(slug) {
 		.split(" ")
 		.map((w) => (w.length ? w.charAt(0).toUpperCase() + w.slice(1) : w))
 		.join(" ");
+}
+
+function getTitle(content, slug) {
+	const heading = content.match(/^#\s+(.+?)\s*#*\s*$/m)?.[1]?.trim();
+	return heading || slugToTitle(slug);
 }
 
 // Ngày hiện tại dạng YYYY-MM-DD
@@ -59,7 +64,7 @@ async function run() {
 		}
 
 		const newFrontmatter = {
-			title: slugToTitle(slug),
+			title: getTitle(parsed.content, slug),
 			created_at: todayISO(),
 			updated_at: todayISO(),
 		};

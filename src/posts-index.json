@@ -1,9 +1,15 @@
 [
   {
-    "slug": "tu-duy-do-duong-trong-toan-hoc",
-    "title": "Tu Duy Do Duong Trong Toan Hoc",
+    "slug": "ky-nang-do-duong-trong-giai-toan",
+    "title": "Kỹ Năng Dò Đường Trong Giải Toán",
     "created_at": "2026-12-15",
-    "updated_at": "2026-12-15"
+    "updated_at": "2026-12-17"
+  },
+  {
+    "slug": "ren-luyen-chu-dong-trong-dieu-kien-bat-loi",
+    "title": "Rèn Luyện Chủ Động Trong Điều Kiện Bất Lợi",
+    "created_at": "2026-12-13",
+    "updated_at": "2026-12-17"
   },
   {
     "slug": "tu-duy-tung-buoc",
@@ -39,12 +45,6 @@
     "slug": "nang-luc-du-doan-buoc-tiep-theo",
     "title": "Nang luc du doan buoc tiep theo trong toan hoc",
     "created_at": "2026-09-27",
-    "updated_at": "2026-12-13"
-  },
-  {
-    "slug": "ren-luyen-trong-dieu-kien-bat-loi-co-kiem-soat",
-    "title": "Ren Luyen Trong Dieu Kien Bat Loi Co Kiem Soat",
-    "created_at": "2026-12-13",
     "updated_at": "2026-12-13"
   },
   {
