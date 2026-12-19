@@ -1,7 +1,7 @@
 ---
-title: 'Dấu hiệu trí tuệ thiên tài: Khả năng chất vấn những điều hiển nhiên'
 created_at: '2026-12-18'
 updated_at: '2026-12-18'
+title: dau hieu tri tue thien tai
 ---
 # Dấu hiệu trí tuệ thiên tài: Khả năng chất vấn những điều hiển nhiên
 

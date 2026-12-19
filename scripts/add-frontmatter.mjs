@@ -1,9 +1,10 @@
 /**
  * Script: add-frontmatter.mjs
- * Mục đích: Quét toàn bộ src/posts/*.md, với file NÀO CHƯA CÓ frontmatter
- * thì tự động chèn thêm title (suy từ tiêu đề H1 đầu tiên, hoặc tên file) + created_at + updated_at (ngày hiện tại dạng YYYY-MM-DD).
+ * Mục đích: Quét toàn bộ src/posts/*.md, tự động thêm title nếu chưa có
+ * (suy từ tên file, đổi dấu gạch ngang thành khoảng trắng và bỏ dấu).
+ * Nếu file chưa có frontmatter, script cũng thêm created_at + updated_at.
  *
- * File nào đã có frontmatter (bắt đầu bằng "---") sẽ được bỏ qua, không đụng vào.
+ * File nào đã có title sẽ được bỏ qua, không đụng vào.
  *
  * Cách chạy:
  *   pnpm add gray-matter fast-glob -D
@@ -20,18 +21,17 @@ import path from "node:path";
 
 const isDryRun = process.argv.includes("--dry-run");
 
-// Chuyển "AI-toan-hoc" -> "Ai Toan Hoc"
+// Chuyển "dau-Hieu-Tri-Tue-Thien-Tai" -> "dau hieu tri tue thien tai"
 function slugToTitle(slug) {
 	return slug
+		.normalize("NFD")
+		.replace(/[\u0300-\u036f]/g, "")
+		.replace(/đ/g, "d")
+		.replace(/Đ/g, "D")
 		.replace(/-/g, " ")
-		.split(" ")
-		.map((w) => (w.length ? w.charAt(0).toUpperCase() + w.slice(1) : w))
-		.join(" ");
-}
-
-function getTitle(content, slug) {
-	const heading = content.match(/^#\s+(.+?)\s*#*\s*$/m)?.[1]?.trim();
-	return heading || slugToTitle(slug);
+		.replace(/\s+/g, " ")
+		.trim()
+		.toLowerCase();
 }
 
 // Ngày hiện tại dạng YYYY-MM-DD
@@ -53,21 +53,19 @@ async function run() {
 	for (const filePath of files) {
 		const raw = fs.readFileSync(filePath, "utf-8");
 		const parsed = matter(raw);
-		const slug = path.basename(filePath, ".md");
+		const slug = path.basename(filePath).replace(/(?:\.md)+$/i, "");
 
-		// Nếu file đã có frontmatter hợp lệ (data không rỗng) thì bỏ qua.
-		const alreadyHasFrontmatter = Object.keys(parsed.data).length > 0;
-
-		if (alreadyHasFrontmatter) {
+		const hasTitle = typeof parsed.data.title === "string" && parsed.data.title.trim().length > 0;
+		if (hasTitle) {
 			skipped++;
 			continue;
 		}
 
-		const newFrontmatter = {
-			title: getTitle(parsed.content, slug),
-			created_at: todayISO(),
-			updated_at: todayISO(),
-		};
+		const newFrontmatter = { ...parsed.data, title: slugToTitle(slug) };
+		if (Object.keys(parsed.data).length === 0) {
+			newFrontmatter.created_at = todayISO();
+			newFrontmatter.updated_at = todayISO();
+		}
 
 		// gray-matter.stringify ghép frontmatter mới + nội dung cũ
 		const newFileContent = matter.stringify(parsed.content.trimStart(), newFrontmatter);
@@ -85,7 +83,7 @@ async function run() {
 	console.log("\n----- Tổng kết -----");
 	console.log(`Tổng số file quét: ${files.length}`);
 	console.log(`Đã thêm frontmatter: ${updated}`);
-	console.log(`Bỏ qua (đã có frontmatter): ${skipped}`);
+	console.log(`Bỏ qua (đã có title): ${skipped}`);
 	if (isDryRun) {
 		console.log("\n(Đây là chế độ --dry-run, CHƯA có file nào thực sự bị ghi đè.)");
 		console.log("Chạy lại không kèm --dry-run để áp dụng thật.");

@@ -1,5 +1,23 @@
 [
   {
+    "slug": "tu-dong-hoa-tu-duy-toan-hoc",
+    "title": "tu dong hoa tu duy toan hoc",
+    "created_at": "2026-11-09",
+    "updated_at": "2026-12-20"
+  },
+  {
+    "slug": "AI-an-ninh-mang",
+    "title": "AI An Ninh Mang",
+    "created_at": "2026-08-16",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "slug": "Joint-Embedding-Predictive-Architecture",
+    "title": "joint embedding predictive architecture",
+    "created_at": "2026-12-19",
+    "updated_at": "2026-12-19"
+  },
+  {
     "slug": "AI-don-bay-tri-tue",
     "title": "AI Don Bay Tri Tue",
     "created_at": "2026-12-18",
@@ -25,7 +43,7 @@
   },
   {
     "slug": "dau-hieu-tri-tue-thien-tai.md",
-    "title": "Dấu hiệu trí tuệ thiên tài: Khả năng chất vấn những điều hiển nhiên",
+    "title": "dau hieu tri tue thien tai",
     "created_at": "2026-12-18",
     "updated_at": "2026-12-18"
   },
@@ -538,12 +556,6 @@
     "title": "Vuot Nguong",
     "created_at": "2026-11-15",
     "updated_at": "2026-11-15"
-  },
-  {
-    "slug": "cach-giai-toan",
-    "title": "Cach Giai Toan",
-    "created_at": "2026-11-09",
-    "updated_at": "2026-11-09"
   },
   {
     "slug": "dai-nhan",
@@ -1144,12 +1156,6 @@
     "title": "Toc Do Trao Doi Chat",
     "created_at": "2026-08-17",
     "updated_at": "2026-08-17"
-  },
-  {
-    "slug": "AI-an-ninh-mang",
-    "title": "AI An Ninh Mang",
-    "created_at": "2026-08-16",
-    "updated_at": "2026-08-16"
   },
   {
     "slug": "AI-khang-sinh",
