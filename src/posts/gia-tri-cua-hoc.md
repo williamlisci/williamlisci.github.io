@@ -1,8 +1,9 @@
 ---
-title: Hoc
 created_at: '2026-08-16'
 updated_at: '2026-12-03'
+title: gia tri cua hoc
 ---
+- Giá trị của quá trình học: Dù lúc đi học chưa kiếm ra tiền, kiến thức tích lũy sẽ giúp mỗi giờ lao động sau này tạo ra giá trị nhân bội so với người không được đào tạo
 - không ai sinh ra đã biết tất cả mọi thứ; con người cần rất nhiều thời gian để trưởng thành và học hỏi. 段永平.
 - Bạn không học cách bước đi bằng việc học thuộc các quy tắc. Bạn học bằng cách tự mình bước đi và vấp ngã
 - con người như những người ngồi ở "đáy giếng". Việc học tập thực chất là quá trình mở rộng miệng giếng để có tầm nhìn rộng mở hơn.
