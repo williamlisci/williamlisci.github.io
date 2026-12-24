@@ -1,9 +1,12 @@
 ---
-title: cach hoc hon nguoi 
+title: hoc cach hoc
 created_at: '2026-12-19'
 updated_at: '2026-12-19'
 ---
 - Sức mạnh của tự học: Càng lớn tuổi và có kinh nghiệm, người thầy vĩ đại nhất chính là tự mình rèn luyện và học hỏi từng chút mỗi ngày
+- Hành động và tư duy thông minh: Điều kiện tiên quyết của tự học là hành động thực chất và làm việc thông minh, không thể chỉ dựa vào sự chăm chỉ suông hay thói quen thụ động
+- Đào sâu biến số và bài học: Thay vì học hời hợt, người học cần chia nhỏ các biến số của vấn đề thành nhiều cấp độ chi tiết để biến từng từ khóa thành bài học thực tiễn
+- Tư duy tự học và chắt lọc tri thức: việc học theo nhu cầu thực tế, đối sánh với chuẩn mực tiên tiến và biết chắt lọc, cô đọng kiến thức từ người thầy thay vì học vẹt hay nghe chung chung
 - Chìa khóa thành công và ứng dụng: hiểu biết và trí tuệ là chìa khóa tạo đòn bẩy cho cuộc đời, học để ứng dụng thực tế chứ không chỉ học đối phó
 - Bản chất của việc học: Học cần sự cởi mở, chọn lọc ý tưởng từ người đối diện và xem việc học là một quá trình cả đời thay vì một sự kiện gắn với bằng cấp
 - Những rào cản cần tránh: Sự ghen tị, tự cao hay tự mãn sẽ làm thui chột khát vọng học hỏi và khiến bạn khó tiếp thu điều mới
