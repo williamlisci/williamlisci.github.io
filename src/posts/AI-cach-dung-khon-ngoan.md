@@ -1,8 +1,9 @@
 ---
-title: ai cach dung khon ngoan
+title: AI - cach dung khon ngoan
 created_at: '2026-12-21'
 updated_at: '2026-12-21'
 ---
+
 - Dùng AI B để đánh giá điểm mơ hồ, thiếu sót trong câu trả lời của AI A, sau đó chuyển đánh giá đó cho AI A tự khắc phục. Vì câu trả lời của AI LLM mang tính xác suất dự đoán, không thể đầy đủ , chính xác 100% ngay từ lần đầu tiên.
 
 - Về mặt bản chất kỹ thuật, các mô hình ngôn ngữ lớn (LLM) hoạt động dựa trên cơ chế dự đoán xác suất token tiếp theo (next-token prediction) dựa trên ngữ cảnh hiện có, chứ không phải là một hệ cơ sở dữ liệu tra cứu cố định hay một bộ biên dịch quy tắc cứng nhắc. Chính vì cơ chế này, việc kết quả lần đầu tiên chưa đạt độ hoàn thiện 100% là điều tất yếu vì ba lý do cốt lõi:
