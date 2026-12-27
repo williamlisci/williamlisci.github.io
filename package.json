@@ -3,7 +3,7 @@
 	"private": true,
 	"version": "0.0.0",
 	"type": "module",
-	"packageManager": "pnpm@12.30.1",
+	"packageManager": "pnpm@12.31.0",
 	"homepage": "https://williamlisci.github.io/",
 	"scripts": {
 		"prebuild": "node scripts/generate-posts-index.mjs",
@@ -29,8 +29,8 @@
 		"@types/katex": "^0.16.8",
 		"@types/node": "^26.6.12",
 		"@types/react-scroll": "^1.8.10",
-		"@types/three": "^0.187.0",
-		"katex": "^0.19.1",
+		"@types/three": "^0.188.0",
+		"katex": "^0.19.4",
 		"postprocessing": "^6.39.6",
 		"react": "^19.3.1",
 		"react-dom": "^19.3.1",
@@ -39,23 +39,23 @@
 		"rehype-katex": "^7.0.1",
 		"remark-gfm": "^4.0.1",
 		"remark-math": "^6.0.0",
-		"three": "^0.187.0"
+		"three": "^0.188.0"
 	},
 	"devDependencies": {
 		"@tailwindcss/typography": "^0.5.20",
 		"@types/react": "^19.3.4",
 		"@types/react-dom": "^19.3.0",
-		"@vitejs/plugin-react": "^6.3.1",
+		"@vitejs/plugin-react": "^6.4.0",
 		"autoprefixer": "^10.7.1",
 		"fast-glob": "^3.3.3",
 		"gray-matter": "^4.0.3",
 		"husky": "^9.1.7",
-		"oxlint": "^1.98.0",
+		"oxlint": "^1.99.0",
 		"oxlint-tsgolint": "^7.1.2000",
 		"postcss": "^8.5.35",
 		"prettier": "^3.10.3",
 		"tailwindcss": "^4.3.5",
 		"typescript": "~7.1.2",
-		"vite": "^8.4.4"
+		"vite": "^8.4.6"
 	}
 }
