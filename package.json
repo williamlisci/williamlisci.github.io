@@ -23,7 +23,7 @@
 	"dependencies": {
 		"@react-three/drei": "^10.7.9",
 		"@react-three/fiber": "^9.8.2",
-		"@react-three/postprocessing": "^3.2.2",
+		"@react-three/postprocessing": "^3.2.3",
 		"@tailwindcss/postcss": "^4.3.5",
 		"@tailwindcss/vite": "^4.3.5",
 		"@types/katex": "^0.16.8",
@@ -50,7 +50,7 @@
 		"fast-glob": "^3.3.3",
 		"gray-matter": "^4.0.3",
 		"husky": "^9.1.7",
-		"oxlint": "^1.99.0",
+		"oxlint": "^1.100.0",
 		"oxlint-tsgolint": "^7.1.2000",
 		"postcss": "^8.5.35",
 		"prettier": "^3.10.3",
