@@ -26,7 +26,7 @@ minimumReleaseAgeExclude:
   - '@typescript-eslint/utils@8.68.0'
   - '@typescript-eslint/visitor-keys@8.68.0'
   - typescript-eslint@8.68.0
-  - '@react-three/postprocessing@3.1.1 || 3.1.2 || 3.1.3'
+  - '@react-three/postprocessing@3.1.1 || 3.1.2 || 3.1.3 || 3.2.4'
   - '@biomejs/biome@2.5.11 || 2.5.13 || 2.6.3 || 2.6.5'
   - '@biomejs/cli-darwin-arm64@2.5.11 || 2.5.13 || 2.6.3 || 2.6.5'
   - '@biomejs/cli-darwin-x64@2.5.11 || 2.5.13 || 2.6.3 || 2.6.5'
@@ -45,7 +45,7 @@ minimumReleaseAgeExclude:
   - react@19.3.1
   - '@biomejs/cli-android-arm64@2.6.3 || 2.6.5'
   - '@biomejs/cli-android-x64@2.6.3 || 2.6.5'
-  - katex@0.19.1 || 0.19.4
+  - katex@0.19.1 || 0.19.4 || 0.19.6
   - '@oxlint/binding-android-arm-eabi@1.94.0'
   - '@oxlint/binding-android-arm64@1.94.0'
   - '@oxlint/binding-darwin-arm64@1.94.0'
