@@ -42,6 +42,3 @@ Khi gặp một vấn đề phức tạp, có thể thử tạm thời nhắm m�
 
 Dĩ nhiên, nhắm mắt không phải phương pháp bảo đảm tạo ra ý tưởng sáng tạo trong mọi trường hợp. Hiệu quả còn phụ thuộc vào đặc điểm nhiệm vụ, môi trường và khả năng tập trung của mỗi người.
 
-**Một nguyên tắc đáng chú ý: giảm đầu vào không cần thiết để tối ưu hóa quá trình xử lý thông tin.**
-
-Trong hoạt động trí tuệ, đôi khi vấn đề không nằm ở việc tiếp nhận thêm bao nhiêu thông tin, mà nằm ở khả năng loại bỏ những thông tin không liên quan để tập trung nguồn lực vào điều thực sự quan trọng.
