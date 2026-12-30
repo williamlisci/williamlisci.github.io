@@ -1,8 +1,9 @@
 ---
-title: nham mat khi suy nghi
+title: nham mat suy nghi
 created_at: '2026-12-29'
 updated_at: '2026-12-29'
 ---
+
 Đôi khi, muốn nhìn thấy nhiều ý tưởng hơn, chúng ta cần tạm thời ngừng nhìn thế giới bên ngoài.
 
 **Nhắm mắt không chỉ là một phản ứng tự nhiên khi tập trung suy nghĩ, mà còn có thể là cách giảm nhiễu từ môi trường để dành nhiều nguồn lực nhận thức hơn cho hoạt động tư duy.**
