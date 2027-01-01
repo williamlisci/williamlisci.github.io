@@ -1,5 +1,35 @@
 [
   {
+    "slug": "nguyen-tac-dam-phan",
+    "title": "nguyen tac dam phan",
+    "created_at": "2027-01-01",
+    "updated_at": "2027-01-01"
+  },
+  {
+    "slug": "nguyen-tac-nhat-quan",
+    "title": "nguyen tac nhat quan",
+    "created_at": "2027-01-01",
+    "updated_at": "2027-01-01"
+  },
+  {
+    "slug": "nguyen-tac-ra-quyet-dinh",
+    "title": "nguyen tac ra quyet dinh",
+    "created_at": "2027-01-01",
+    "updated_at": "2027-01-01"
+  },
+  {
+    "slug": "nguyen-tac-tap-trung",
+    "title": "nguyen tac tap trung",
+    "created_at": "2027-01-01",
+    "updated_at": "2027-01-01"
+  },
+  {
+    "slug": "nguyen-tac-thuc-thi",
+    "title": "nguyen tac thuc thi",
+    "created_at": "2027-01-01",
+    "updated_at": "2027-01-01"
+  },
+  {
     "slug": "AI-kinh-doanh",
     "title": "ai kinh doanh",
     "created_at": "2026-12-30",
