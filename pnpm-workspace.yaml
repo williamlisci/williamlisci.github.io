@@ -45,7 +45,7 @@ minimumReleaseAgeExclude:
   - react@19.3.1
   - '@biomejs/cli-android-arm64@2.6.3 || 2.6.5'
   - '@biomejs/cli-android-x64@2.6.3 || 2.6.5'
-  - katex@0.19.1 || 0.19.4 || 0.19.6
+  - katex@0.19.1 || 0.19.4 || 0.19.6 || 0.19.8
   - '@oxlint/binding-android-arm-eabi@1.94.0'
   - '@oxlint/binding-android-arm64@1.94.0'
   - '@oxlint/binding-darwin-arm64@1.94.0'
